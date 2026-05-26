@@ -1,0 +1,28 @@
+{
+  "name": "@fb/webhook-service",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Facebook webhook ingest service that validates, normalizes, and publishes raw events to Kafka",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test:webhook": "node src/testWebhook.js",
+    "subscribe:page": "node src/subscribePage.js",
+    "test": "jest --runInBand"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.1.5",
+    "kafkajs": "^2.2.4",
+    "ioredis": "^5.3.2"
+  }
+  ,
+  "devDependencies": {
+    "jest": "^29.6.1"
+  }
+}

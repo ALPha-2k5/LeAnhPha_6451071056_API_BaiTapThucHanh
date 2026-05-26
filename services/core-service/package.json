@@ -1,0 +1,16 @@
+{
+  "name": "@fb/core-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/consumer.js",
+  "scripts": {
+    "start": "node src/consumer.js",
+    "dev": "node --watch src/consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "ioredis": "^5.3.2",
+    "dotenv": "^16.4.5",
+    "prom-client": "^14.2.0"
+  }
+}
